@@ -7,7 +7,7 @@ import { useNavigate } from "react-router-dom";
 export default function AuthPage() {
   const loginImage = "https://sig1.co/img-twitter-1";
   const url =
-    "https://auth-back-end-sigmaschooltech.sigma-school-full-stack.repl.co";
+    "https://7508a120-c527-473d-b83c-a4af2f47d71e-00-1mkbwm4054hu4.pike.replit.dev:3000";
 
   // Possible values: null (no modal shows), "Login", "SignUp"
   const [modalShow, setModalShow] = useState(null);
