@@ -12,14 +12,13 @@ export default function NewPostModal({ show, handleClose }) {
     const decode = jwtDecode(token);
     const userId = decode.id;
 
-    //Prepare data to be sent
     const data = {
-      title: "Post Title", //Add functionality to set this properly
+      title: "Post Title",
       content: postContent,
       user_id: userId,
     };
 
-    //Make your API call here
+    //Make your API call
     axios
       .post(
         "https://6f6ae8f7-0b6b-4010-9ea8-034cf0ac076c-00-348zvd0z6acw5.pike.replit.dev/posts",
